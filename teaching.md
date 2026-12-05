@@ -7,12 +7,10 @@ I work with preservice science teachers at Chulalongkorn University. My teaching
 
 ## General Science Teaching
 
-Designing lessons and examining opportunities for students to learn science.
 
-## Contemporary Approaches in Science Education
+## Contemporary Issues in Science Education
 
-Exploring engineering design and contemporary approaches to science teaching.
 
 ## Introduction to Meteorology
 
-Making sense of weather and atmospheric phenomena.
+
