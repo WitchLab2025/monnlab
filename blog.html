@@ -1,0 +1,6 @@
+---
+layout: page
+title: Notes on teaching & learning
+permalink: /blog/
+---
+<p>Questions, classroom reflections, and ideas in progress.</p><div class="postlist">{% for post in site.posts %}<article><p class="tag">{{ post.category | default: 'Notebook' | escape }} · {{ post.date | date: '%d %B %Y' }}</p><h2><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h2><p>{{ post.description | escape }}</p><a class="textlink" href="{{ post.url | relative_url }}">Read note</a></article>{% else %}<p>No notes published yet.</p>{% endfor %}</div>

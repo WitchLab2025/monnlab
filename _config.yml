@@ -1,0 +1,12 @@
+title: MonnLab
+description: Science Education · Teacher Learning · Classroom Inquiry
+author: Witchayada Nawanidbumrung
+url: "https://witchlab2025.github.io"
+baseurl: "/monnlab"
+timezone: Asia/Bangkok
+markdown: kramdown
+permalink: /blog/:year/:month/:day/:title/
+exclude:
+  - README.md
+  - EDITING-GUIDE-TH.md
+  - POST-TEMPLATE.txt

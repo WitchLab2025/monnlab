@@ -1,0 +1,18 @@
+---
+layout: post
+title: "Your article title"
+date: 2026-12-05 09:00:00 +0700
+category: "Teaching"
+description: "A short summary for the blog list."
+---
+Write your opening paragraph here.
+
+## A section heading
+
+Write the next paragraph here.
+
+**Bold text** and *italic text*.
+
+[Link text](https://example.com)
+
+<!-- Save a new post as _posts/YYYY-MM-DD-short-title.md; change both the filename date and date above. -->

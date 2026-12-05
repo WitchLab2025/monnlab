@@ -1,0 +1,4 @@
+---
+layout: default
+---
+<article class="page"><a class="back" href="{{ '/blog/' | relative_url }}">All notes</a><p class="eyebrow">{{ page.category | default: 'Notebook' | escape }} · {{ page.date | date: '%d %B %Y' }}</p><h1>{{ page.title | escape }}</h1><div class="prose">{{ content }}</div></article>
